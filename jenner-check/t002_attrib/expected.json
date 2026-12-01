@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T06:21:26.624057Z",
+  "_captured_run_id": "r_64934812002c42649cd4cd6511361487",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ATTRIBSAMPLE has 2 observations and 2 variables.",
+    "NOTE: The data set WORK.CLASSSAMPLE has 19 observations and 5 variables.",
+    "NOTE: The data set WORK.CLASSSAMPLE has 19 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_keep_columns",
+  "source_file": "Chapter5/Chapter5.1 Subset Column(Keep) .sas",
+  "source_blob_sha": "7d7b9c177dfe9ba6cfb65cc65377cb6fa46d3dbb",
+  "source_commit": "204f065728e8e8d2f668725554bb61e78df82a59",
+  "notes": "Script copied unmodified from the repo; only an autoexec with options obs=100 is added."
+}

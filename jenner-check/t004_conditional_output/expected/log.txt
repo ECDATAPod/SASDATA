@@ -1,0 +1,29 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*5.5.1 Conditional Output	*/
+5           data CARS_ASIA   CARS_EUROPE CARS_USA CAR_OTHER ;
+6             set sashelp.cars   ;
+7
+8          	  if UPCASE(origin)  = 'ASIA' then output   CARS_ASIA;
+9          	   else  if UPCASE(origin)  = 'EUROPE' then output   CARS_EUROPE;
+10         	   else  if UPCASE(origin)  = 'USA' then output   CARS_USA;
+11         	   else output CAR_OTHER;
+12         RUN;
+NOTE: DATA WORK.CARS_ASIA WORK.CARS_EUROPE WORK.CARS_USA WORK.CAR_OTHER
+
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+NOTE: Multi-output DATA step splits stream into: CARS_ASIA CARS_EUROPE CARS_USA CAR_OTHER
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARS_ASIA has 18 observations and 15 variables.
+NOTE: The data set WORK.CARS_EUROPE has 34 observations and 15 variables.
+NOTE: The data set WORK.CARS_USA has 48 observations and 15 variables.
+NOTE: The data set WORK.CAR_OTHER has 0 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13
+14
+15

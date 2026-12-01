@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T06:21:25.522504Z",
+  "_captured_run_id": "r_13c8a0b4f2d14c839460a78fc3a0c37a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SCANFUNC has 1 observations and 4 variables.",
+    "NOTE: The data set WORK.CATFUNC has 1 observations and 5 variables.",
+    "NOTE: The data set WORK.ROUNDFUNC has 1 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

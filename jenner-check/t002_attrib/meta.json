@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_attrib",
+  "source_file": "Chapter3/Chapter  3.4 Attrib.sas",
+  "source_blob_sha": "aea32c8f46ee5fc21173a3b0c21b8514e8b8af50",
+  "source_commit": "204f065728e8e8d2f668725554bb61e78df82a59",
+  "notes": "Script copied unmodified from the repo; only an autoexec with options obs=100 is added."
+}

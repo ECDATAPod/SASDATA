@@ -1,0 +1,94 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data putfunc;
+5          input amount 8.2;
+6          format amount dollar8.2;
+7          amount_str = put(amount, dollar8.2);
+8          datalines;
+10         ;
+11         Run;
+NOTE: DATA WORK.PUTFUNC
+
+NOTE: Processing inline DATALINES (1 lines)
+NOTE: At least one W.D format was too small for the number to be printed. The decimal may be shifted by the "BEST" format.
+
+NOTE: The data set WORK.PUTFUNC has 1 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+12
+13         data inputfunc;
+14         input amount_str $12.;
+15         amount = input(amount_str, dollar12.2);
+16         datalines;
+18         ;
+19         Run;
+NOTE: DATA WORK.INPUTFUNC
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: The data set WORK.INPUTFUNC has 1 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+20
+21
+22         data scanfunc;
+23         input name $12. salary 9.2;
+24         format salary dollar10.2;
+25         last_name = scan(name, -1, ' ');
+26         salary_str = put(salary, dollar10.2);
+27         datalines;
+29         ;
+30         run;
+NOTE: DATA WORK.SCANFUNC
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: The data set WORK.SCANFUNC has 1 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+31
+32         data catfunc;
+33         input first_name $5. last_name $5. salary 8.2;
+34         format salary dollar10.2;
+35         full_name = catx(' ', first_name,last_name );
+36         output_str = catx(' ', full_name, put(salary, dollar10.2));
+37         put output_str;
+38         datalines;
+40         ;
+41         run;
+NOTE: DATA WORK.CATFUNC
+
+NOTE: Processing inline DATALINES (1 lines)
+John Smith $50,000.50
+
+NOTE: The data set WORK.CATFUNC has 1 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+42
+43
+44         data roundfunc;
+45         input value 8.2;
+46         format value dollar8.2;
+47         rounded_value = round(value, 2);
+48         put rounded_value;
+49         datalines;
+51         ;
+52         Run;
+NOTE: DATA WORK.ROUNDFUNC
+
+NOTE: Processing inline DATALINES (1 lines)
+12346
+
+NOTE: The data set WORK.ROUNDFUNC has 1 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+53
+54
+55

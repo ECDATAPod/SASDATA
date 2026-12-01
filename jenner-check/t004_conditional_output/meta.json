@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_conditional_output",
+  "source_file": "Chapter5/Chapter5.5 Condition Output.sas",
+  "source_blob_sha": "c8567a2a867de46cf64f671f6d8b011a323891c4",
+  "source_commit": "204f065728e8e8d2f668725554bb61e78df82a59",
+  "notes": "Script copied unmodified from the repo; only an autoexec with options obs=100 is added."
+}
