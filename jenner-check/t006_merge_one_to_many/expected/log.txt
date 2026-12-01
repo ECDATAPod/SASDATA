@@ -1,0 +1,73 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Merging the data sets one-to-many */
+5          /* Creating the sample data sets */
+6          data orders;
+7          length OrderID $5 CustomerID $2  OrderDate 8;
+8          input OrderID  CustomerID  OrderDate ;
+9          format OrderDate YYMMDD10.;
+10         informat OrderDate YYMMDD10.;
+11         datalines;
+14         ;
+15         run;
+NOTE: DATA WORK.ORDERS
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.ORDERS has 2 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+16
+17         data order_details;
+18         length OrderID $5 ProductID $4  Quantity 8;
+19         input OrderID ProductID Quantity;
+20         datalines;
+24         ;
+25         run;
+NOTE: DATA WORK.ORDER_DETAILS
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.ORDER_DETAILS has 3 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27
+28         /* 6.3.1 Merging the data sets one-to-many */
+29
+30         proc sort data = orders;
+31          by orderid;
+32         run;
+NOTE: PROC SORT data=WORK.ORDERS
+
+NOTE: There were 2 observations read from the data set WORK.ORDERS.
+NOTE: The data set WORK.ORDERS has 2 observations and 3 variables.
+NOTE: PROC SORT statement used.
+33
+34         proc sort data = order_details;
+35          by orderid;
+36         run;
+NOTE: PROC SORT data=WORK.ORDER_DETAILS
+
+NOTE: There were 3 observations read from the data set WORK.ORDER_DETAILS.
+NOTE: The data set WORK.ORDER_DETAILS has 3 observations and 3 variables.
+NOTE: PROC SORT statement used.
+37
+38         data merged_data;
+39         merge orders(in=a) order_details(in=b);
+40         by OrderID;
+41         if a;
+42         run;
+NOTE: DATA WORK.MERGED_DATA
+
+
+NOTE: There were 2 observations read from the data set WORK.ORDERS.
+NOTE: There were 3 observations read from the data set WORK.ORDER_DETAILS.
+NOTE: The data set WORK.MERGED_DATA has 3 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

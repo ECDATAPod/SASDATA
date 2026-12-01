@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_merge_nonmatched",
+  "source_file": "Chapter6/Chapter6.4 MERGE NONMATCHED.sas",
+  "source_blob_sha": "86921d71943f54353b450ec8c6f2d7870421869d",
+  "source_commit": "204f065728e8e8d2f668725554bb61e78df82a59",
+  "notes": "Script copied unmodified from the repo; only an autoexec with options obs=100 is added."
+}

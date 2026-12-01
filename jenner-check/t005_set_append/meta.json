@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_set_append",
+  "source_file": "Chapter6/Chapter6.1 SET APPEND.sas",
+  "source_blob_sha": "fa5de6bb28a8f8e39d28ba2b10a6f531a9147fa5",
+  "source_commit": "204f065728e8e8d2f668725554bb61e78df82a59",
+  "notes": "Script copied unmodified from the repo; only an autoexec with options obs=100 is added."
+}

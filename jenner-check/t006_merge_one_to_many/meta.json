@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_merge_one_to_many",
+  "source_file": "Chapter6/Chapter6.3 MERGE one to many.sas",
+  "source_blob_sha": "482ea48c78a36e08a514ff2a09ff4f67ebcdd396",
+  "source_commit": "204f065728e8e8d2f668725554bb61e78df82a59",
+  "notes": "Script copied unmodified from the repo; only an autoexec with options obs=100 is added."
+}
